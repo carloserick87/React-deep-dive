@@ -1,0 +1,8 @@
+# macOS system files
+.DS_Store
+
+# JetBrains IDE files
+.idea
+
+# Exercises
+01-reforzamiento
