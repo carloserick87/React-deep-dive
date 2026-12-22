@@ -1,6 +1,8 @@
 # React
 
-![react_logo](/docs/image/React-icon.png)
+<p align="center">
+  <img src="./docs/image/React-icon.png" alt="React Logo">
+</p>
 
 ## Overview
 A collection of projects and practical implementations built with React, exploring modern frontend development, reusable components, application architecture, and development best practices.
